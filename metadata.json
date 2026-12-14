@@ -1,0 +1,8 @@
+{
+  "name": "Parul Fitness Centre",
+  "description": "A luxury women-only fitness and wellness club in Agra, Uttar Pradesh. Safe, private, female-led strength, yoga, cardio, and nutrition guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
